@@ -1,0 +1,15 @@
+body{
+    font-family: Roboto;
+    margin: 0px;
+    padding-top: 65px;
+    padding-left: 70px;
+    background-color: rgb(228, 231, 233);
+    padding-bottom: 50px;
+}
+p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+a{
+    text-decoration: none;
+}

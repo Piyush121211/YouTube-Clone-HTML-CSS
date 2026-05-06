@@ -1,0 +1,81 @@
+.header{
+    height: 55px;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(192,192,192);
+    border-bottom-style:solid ;
+    z-index: 100;
+}
+.start_section{
+    width: 150px;
+    align-items: center;
+    display: flex;
+}
+.center_section{
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+}
+.end_section{
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.bar::placeholder{
+    font-style: arial;
+    padding-left:12px ;
+}
+.bar{
+    border-color:rgb(192,192,192);
+    box-shadow: inset 1px 2px 5px rgba(0, 0, 0, 0.1);
+}
+.search{
+    position: relative;
+}
+.mic_tooltip{
+    bottom: -25px;right: -10px;
+}
+.create{
+    bottom: -25px;
+    left: -3px;
+}
+.music{
+    bottom: -25px;
+    left: 0px;
+}
+.notifications{
+    bottom: -25px;
+    left: 0px;
+}
+.mic_tooltip,.create,.music,.notifications{
+    position: absolute;
+    background-color: black;
+    color: white;
+    border-radius: 4px;
+    opacity:0 ;
+    transition: opacity 0.3s ease;
+}
+
+.search:hover .mic_tooltip {
+    opacity: 1;
+}
+.search:hover .create{
+    opacity: 1;
+}
+.search:hover .music{
+    opacity: 1;
+}
+.search:hover .notifications{
+    opacity: 1;
+}
